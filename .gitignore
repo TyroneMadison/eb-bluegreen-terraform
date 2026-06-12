@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Build artifacts and zips
+*.zip
+
+# Leftover junk from zip tooling
+include/
+lib/
+man/
+manifest/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
